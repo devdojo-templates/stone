@@ -1,0 +1,21 @@
+{
+    "name": "Stone",
+    "dialect": "html",
+    "description": "A calm, confident studio site on warm paper — serif display headlines, a numbered fullscreen menu, an ink-dark pricing tier, and a remembered light/dark mode.",
+    "icon": "🪨",
+    "repo": "https://github.com/devdojo-templates/stone",
+    "order": 13,
+    "category": "business",
+    "theme": "light",
+    "accent": "#c2410c",
+    "themeable": true,
+    "palette": "stone",
+    "fonts": "fraunces-hanken",
+    "appearance": "light",
+    "pages": [
+        "Home",
+        "About",
+        "Pricing",
+        "Contact"
+    ]
+}

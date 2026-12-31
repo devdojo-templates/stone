@@ -1,0 +1,22 @@
+<!--
+    Pricing — served at "/pricing". The plans live in
+    src/data/collections/pricing.json and the questions in faq.json.
+-->
+<LayoutsMain title="Pricing" description="Simple plans with lifetime access and free updates — Basic for small projects, Pro for scale, and Team for organizations. No surprises.">
+
+    <SectionsPageHeader
+        eyebrow="Pricing"
+        heading="Plans that scale with the work"
+        body="Choose the plan that best suits your needs. Every one includes lifetime access to what you build — and if you are unsure, we will recommend honestly." />
+
+    <SectionsPricing :items="pricing" />
+
+    <SectionsFaq :items="faq" />
+
+    <SectionsCta
+        heading="Still have questions?"
+        body="Describe your case and we will point you to the right plan — no pitch, just a straight answer."
+        buttonText="Contact us"
+        buttonLink="/contact" />
+
+</LayoutsMain>
